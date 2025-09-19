@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "708377434595",
+    "project_id": "click2cart-22bac",
+    "storage_bucket": "click2cart-22bac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708377434595:android:2e9c7efae9bf6521a868d6",
+        "android_client_info": {
+          "package_name": "com.example.click2cart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA10Zgu4KH5BbB0Wnu5MvlQ96fY4VBT0yI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

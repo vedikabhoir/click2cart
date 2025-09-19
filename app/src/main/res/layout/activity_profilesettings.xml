@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="60dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Business Name -->
+        <EditText
+            android:id="@+id/etBusinessName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Business Name"
+            android:inputType="text"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- Instagram ID -->
+        <EditText
+            android:id="@+id/etInstagramID"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Instagram ID"
+            android:inputType="text"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- Custom Link (base + slug) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Custom Link"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- horizontal: readonly base + editable slug -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+
+            <!-- read-only base URL -->
+            <TextView
+                android:id="@+id/tvBaseUrl"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="https://click2cart-22bac.web.app/"
+                android:textColor="#6D4C41"
+                android:padding="10dp"
+                android:background="@android:color/transparent" />
+
+            <!-- slug editable part -->
+            <EditText
+                android:id="@+id/etSlug"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="yourslug (letters only)"
+                android:inputType="text"
+                android:padding="8dp"
+                tools:ignore="TouchTargetSizeCheck"
+                android:textColor="#000000"
+                android:textColorHint="#888888"/>
+        </LinearLayout>
+
+        <!-- Combined Full Link (copy-friendly) -->
+        <TextView
+            android:id="@+id/tvFullLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="https://click2cart-22bac.web.app/"
+            android:textColor="#1E88E5"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:background="@android:color/transparent"
+            android:autoLink="web"
+            android:layout_marginTop="8dp"/>
+
+
+        <!-- Phone Number -->
+        <EditText
+            android:id="@+id/etPhoneNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:layout_marginTop="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- Shop Info -->
+        <EditText
+            android:id="@+id/etShopInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Shop Info"
+            android:inputType="textMultiLine"
+            android:layout_marginTop="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- Dispatch Time -->
+        <EditText
+            android:id="@+id/etDispatchTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Dispatch Time"
+            android:inputType="text"
+            android:layout_marginTop="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- Shipping Charge -->
+        <EditText
+            android:id="@+id/etShippingCharge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Shipping Charge"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- Minimum Order Value -->
+        <EditText
+            android:id="@+id/etMinOrderValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Minimum Order Value"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- Contact Info -->
+        <EditText
+            android:id="@+id/etContactInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contact Info"
+            android:inputType="textMultiLine"
+            android:layout_marginTop="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- Payment Settings -->
+        <EditText
+            android:id="@+id/etPaymentSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Payment Settings (Dummy)"
+            android:inputType="text"
+            android:layout_marginTop="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- Discount Code Manager -->
+        <EditText
+            android:id="@+id/etDiscountCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Discount Code (Optional)"
+            android:inputType="text"
+            android:layout_marginTop="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#888888"/>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#6D4C41"
+            android:textColor="@android:color/white"
+            android:text="Save Changes" />
+
+        <!-- Delete Account -->
+        <Button
+            android:id="@+id/btnDeleteAccount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#D32F2F"
+            android:textColor="@android:color/white"
+            android:text="Delete Account" />
+
+        <!-- Logout -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#A1887F"
+            android:textColor="@android:color/white"
+            android:text="Logout" />
+    </LinearLayout>
+</ScrollView>
